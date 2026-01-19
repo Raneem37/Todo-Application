@@ -1,0 +1,7 @@
+flutter_native_splash:
+  image: assets/images/logo@2x.png
+  color: "#DFECDB"
+
+  android_12:
+    image: assets/images/Group todo logo.png
+    color: "#DFECDB"

@@ -1,0 +1,30 @@
+
+import 'package:flutter/material.dart';
+
+class Settingstab extends StatelessWidget {
+
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20),
+        child: Column(
+          children:[
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text("logout" , style: TextStyle(fontSize: 20 , fontWeight: FontWeight.bold),),
+                IconButton(onPressed:(){},
+                    icon:Icon(Icons.logout,
+                      size: 30,
+                    ))
+              ],
+      
+            )
+      
+          ], ),
+      ),
+    );
+  }
+}

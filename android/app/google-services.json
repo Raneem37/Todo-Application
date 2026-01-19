@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434556864108",
+    "project_id": "todo--last-isa",
+    "storage_bucket": "todo--last-isa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434556864108:android:c54e915e34bf04d20afa49",
+        "android_client_info": {
+          "package_name": "com.example.todoo_version4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuCXaHf3ZttCxMnOTaKjFICVUfO0l1Oi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
